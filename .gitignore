@@ -1,0 +1,17 @@
+# Java Build Outputs
+out/
+bin/
+*.class
+*.jar
+
+# Local Access Database
+*.accdb
+*.mdb
+*.laccdb
+
+# OS / IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
